@@ -20,6 +20,8 @@ Configure these FastGPT secrets:
 
 Use least-privilege keys and keep them in FastGPT secrets rather than source code, input values, or `.env` files.
 
+The Datadog application key should have read permissions for the resources used by the workflow. The plugin does not require write permissions because every operation is read-only.
+
 ## Examples
 
 - Metrics: query `avg:system.cpu.user{*} by {host}` for a Unix-second window.
